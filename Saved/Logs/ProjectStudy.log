@@ -1378,3 +1378,1279 @@ LogConfig: CVar [[framepro.ScopeMinTimeMicroseconds:10]] deferred - dummy variab
 [2026.05.14-08.15.43:644][910]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1030.810059
 [2026.05.14-08.15.44:644][914]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.05.14-08.15.44:644][914]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1031.476929, Update Interval: 311.457245
+[2026.05.14-08.21.07:721][882]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1354.849487
+[2026.05.14-08.21.08:720][885]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.05.14-08.21.08:720][885]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1355.515747, Update Interval: 338.799408
+[2026.05.14-08.22.17:112][238]Cmd: DELETE
+[2026.05.14-08.22.17:112][238]Cmd: ACTOR DELETE
+[2026.05.14-08.22.17:117][238]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.05.14-08.22.17:139][238]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.05.14-08.22.17:141][238]LogEditorActor: Deleted 1 Actors (0.027 secs)
+[2026.05.14-08.23.04:902][ 74]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.05.14-08.23.04:935][ 76]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.05.14-08.23.06:111][146]Cmd: BRUSH ADD SELECTNEWBRUSH
+[2026.05.14-08.23.55:897][117]LogDebuggerCommands: Repeating last play command: 選択ビューポート
+[2026.05.14-08.23.55:902][117]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.05.14-08.23.55:902][117]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.05.14-08.23.55:906][117]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.05.14-08.23.55:906][117]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.05.14-08.23.55:906][117]LogPlayLevel: Creating play world package: /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.23.55:909][117]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002298s)
+[2026.05.14-08.23.55:909][117]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Project/Levels/TestLevel.TestLevel to /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel (0.002354s)
+[2026.05.14-08.23.55:928][117]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.05.14-08.23.55:930][117]LogChaosDD: Creating Chaos Debug Draw Scene for world TestLevel
+[2026.05.14-08.23.55:931][117]LogPlayLevel: PIE: World Init took: (0.001511s)
+[2026.05.14-08.23.55:932][117]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.05.14-08.23.55:932][117]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.05.14-08.23.55:932][117]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.05.14-08.23.55:932][117]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.05.14-08.23.55:932][117]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.05.14-08.23.55:932][117]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.05.14-08.23.55:935][117]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.05.14-08.23.55:937][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.23.55:937][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.23.55:938][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.23.55:938][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.23.55:938][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.23.55:939][117]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.23.55:948][117]LogAudioMixer: Display: Using Audio Hardware Device スピーカー (Senary Audio)
+[2026.05.14-08.23.55:949][117]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.05.14-08.23.55:949][117]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.05.14-08.23.55:949][117]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.05.14-08.23.55:949][117]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.05.14-08.23.55:949][117]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.05.14-08.23.55:952][117]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.05.14-08.23.55:952][117]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.05.14-08.23.55:952][117]LogInit: FAudioDevice initialized with ID 2.
+[2026.05.14-08.23.55:952][117]LogAudio: Display: Audio Device (ID: 2) registered with world 'TestLevel'.
+[2026.05.14-08.23.55:952][117]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.05.14-08.23.55:956][117]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.05.14-08.23.55:957][117]LogWorld: Bringing World /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel up for play (max tick rate 60) at 2026.05.14-17.23.55
+[2026.05.14-08.23.55:957][117]LogWorld: Bringing up level for play took: 0.000622
+[2026.05.14-08.23.55:959][117]LogOnline: OSS: Created online subsystem instance for: :Context_3
+[2026.05.14-08.23.55:977][117]PIE: サーバーにログインしました
+[2026.05.14-08.23.55:979][117]PIE: PIE合計開始時間 0.078 秒。
+[2026.05.14-08.23.56:039][118]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.05.14-08.24.03:607][565]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.24.03:607][565]LogWorld: BeginTearingDown for /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.24.03:607][565]LogWorld: UWorld::CleanupWorld for TestLevel, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.24.03:608][565]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.24.03:609][565]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.05.14-08.24.03:611][565]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.24.03:626][565]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.24.03:626][565]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.05.14-08.24.03:627][565]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=4
+[2026.05.14-08.24.03:629][565]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=2
+[2026.05.14-08.24.03:637][565]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.05.14-08.24.03:671][567]LogPlayLevel: Display: Destroying online subsystem :Context_3
+[2026.05.14-08.24.51:273][405]LogContentBrowser: Deferred new asset folder creation: 新規フォルダ
+[2026.05.14-08.24.51:281][405]LogContentBrowser: Creating deferred item: 新規フォルダ
+[2026.05.14-08.24.51:291][406]LogContentBrowser: Renaming the item being created (Deferred Item: 新規フォルダ).
+[2026.05.14-08.24.58:826][858]LogContentBrowser: Attempting asset rename: 新規フォルダ -> Assets
+[2026.05.14-08.24.58:826][858]LogContentBrowser: End creating deferred item 新規フォルダ
+[2026.05.14-08.25.04:215][176]LogContentBrowser: Deferred new asset folder creation: 新規フォルダ
+[2026.05.14-08.25.04:223][176]LogContentBrowser: Creating deferred item: 新規フォルダ
+[2026.05.14-08.25.04:278][178]LogContentBrowser: Renaming the item being created (Deferred Item: 新規フォルダ).
+[2026.05.14-08.25.12:083][642]LogContentBrowser: Attempting asset rename: 新規フォルダ -> Mesheds
+[2026.05.14-08.25.12:083][642]LogContentBrowser: End creating deferred item 新規フォルダ
+[2026.05.14-08.26.21:984][821]LogSlate: Window 'パスを選択' being destroyed
+[2026.05.14-08.26.22:092][821]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor
+[2026.05.14-08.26.22:092][821]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor
+[2026.05.14-08.26.22:094][821]LogActorFactory: Actor Factory spawned StaticMesh /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor as actor: StaticMeshActor /Game/Project/Levels/TestLevel.TestLevel:PersistentLevel.StaticMeshActor_1
+[2026.05.14-08.26.22:101][821]LogStaticMesh: Display: スタティックメッシュをビルド中 STM_TestFloor (推定必須メモリ：0.02492 MB)...
+[2026.05.14-08.26.22:106][821]LogStaticMesh: Built static mesh [0.02s] /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor
+[2026.05.14-08.26.22:182][821]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2026.05.14-08.26.40:152][888]LogAssetEditorSubsystem: Opening Asset editor for StaticMesh /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor
+[2026.05.14-08.26.40:214][888]LogStreaming: Display: FlushAsyncLoading(405): 1 QueuedPackages, 0 AsyncPackages
+[2026.05.14-08.27.07:564][417]LogDebuggerCommands: Repeating last play command: 選択ビューポート
+[2026.05.14-08.27.07:568][417]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.05.14-08.27.07:568][417]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.05.14-08.27.07:568][417]LogPlayLevel: Creating play world package: /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.27.07:570][417]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001737s)
+[2026.05.14-08.27.07:570][417]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Project/Levels/TestLevel.TestLevel to /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel (0.001781s)
+[2026.05.14-08.27.07:598][417]LogUObjectHash: Compacting FUObjectHashTables data took   0.39ms
+[2026.05.14-08.27.07:599][417]LogChaosDD: Creating Chaos Debug Draw Scene for world TestLevel
+[2026.05.14-08.27.07:600][417]LogPlayLevel: PIE: World Init took: (0.001464s)
+[2026.05.14-08.27.07:600][417]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.05.14-08.27.07:600][417]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.05.14-08.27.07:600][417]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.05.14-08.27.07:600][417]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.05.14-08.27.07:600][417]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.05.14-08.27.07:600][417]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.05.14-08.27.07:602][417]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.05.14-08.27.07:604][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.27.07:604][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.27.07:604][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.27.07:605][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.27.07:605][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.27.07:605][417]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.27.07:616][417]LogAudioMixer: Display: Using Audio Hardware Device スピーカー (Senary Audio)
+[2026.05.14-08.27.07:616][417]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.05.14-08.27.07:616][417]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.05.14-08.27.07:616][417]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.05.14-08.27.07:616][417]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.05.14-08.27.07:616][417]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.05.14-08.27.07:619][417]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.05.14-08.27.07:619][417]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.05.14-08.27.07:619][417]LogInit: FAudioDevice initialized with ID 3.
+[2026.05.14-08.27.07:619][417]LogAudio: Display: Audio Device (ID: 3) registered with world 'TestLevel'.
+[2026.05.14-08.27.07:619][417]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.05.14-08.27.07:622][417]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.05.14-08.27.07:623][417]LogWorld: Bringing World /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel up for play (max tick rate 60) at 2026.05.14-17.27.07
+[2026.05.14-08.27.07:623][417]LogWorld: Bringing up level for play took: 0.000648
+[2026.05.14-08.27.07:625][417]LogOnline: OSS: Created online subsystem instance for: :Context_5
+[2026.05.14-08.27.07:629][417]PIE: サーバーにログインしました
+[2026.05.14-08.27.07:630][417]PIE: PIE合計開始時間 0.062 秒。
+[2026.05.14-08.27.07:683][418]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.05.14-08.27.11:493][642]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1718.584961
+[2026.05.14-08.27.11:777][659]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.05.14-08.27.11:777][659]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1718.851685, Update Interval: 329.643860
+[2026.05.14-08.27.11:907][665]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.27.11:907][665]LogWorld: BeginTearingDown for /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.27.11:907][665]LogWorld: UWorld::CleanupWorld for TestLevel, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.27.11:907][665]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.27.11:908][665]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.05.14-08.27.11:910][665]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.27.11:926][665]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.05.14-08.27.11:926][665]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.05.14-08.27.11:926][665]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=4
+[2026.05.14-08.27.11:928][665]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=2
+[2026.05.14-08.27.11:931][665]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.27.11:933][665]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.05.14-08.27.11:982][666]LogPlayLevel: Display: Destroying online subsystem :Context_5
+[2026.05.14-08.28.06:897][880]LogContentBrowser: Deferred new asset folder creation: 新規フォルダ
+[2026.05.14-08.28.06:906][880]LogContentBrowser: Creating deferred item: 新規フォルダ
+[2026.05.14-08.28.06:915][881]LogContentBrowser: Renaming the item being created (Deferred Item: 新規フォルダ).
+[2026.05.14-08.28.15:769][412]LogContentBrowser: Attempting asset rename: 新規フォルダ -> Materials
+[2026.05.14-08.28.15:769][412]LogContentBrowser: End creating deferred item 新規フォルダ
+[2026.05.14-08.28.25:573][990]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.05.14-08.28.25:582][990]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.05.14-08.28.25:617][992]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.05.14-08.28.32:110][382]LogContentBrowser: Attempting asset rename: NewMaterial -> M_Red
+[2026.05.14-08.28.32:114][382]LogContentBrowser: End creating deferred item NewMaterial
+[2026.05.14-08.28.37:165][678]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Project/Assets/Materials/M_Red.M_Red
+[2026.05.14-08.28.37:583][678]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.28.37:583][678]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.28.37:583][678]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.28.37:583][678]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.28.37:591][678]LogSlate: Took 0.000188 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Shader Count: 3
+[2026.05.14-08.28.37:688][680]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.28.56:644][812]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.28.56:645][812]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.28.56:645][812]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.28.56:645][812]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.28.56:748][815]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.22:575][343]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.29.22:575][343]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.29.22:575][343]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.29.22:575][343]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.22:661][345]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.29.22:661][345]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.29.22:661][345]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.29.22:661][345]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.29.22:661][345]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.29.22:993][365]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.33:584][995]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.29.33:584][995]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.29.33:584][995]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.29.33:584][995]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.29.33:635][998]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.29.52:317][103]LogStreaming: Display: FlushAsyncLoading(411): 1 QueuedPackages, 0 AsyncPackages
+[2026.05.14-08.29.52:378][103]LogTexture: Display: テクスチャをビルドしています:/BaseMaterial/Textures/Noises/T_Voronoi_Perturbed_1k_RGBA8_nonVT.T_Voronoi_Perturbed_1k_RGBA8_nonVT (BGRA8、2048x2048 x1x1x1) (推定必須メモリ:145.000 MB)、EncodeSpeed:Fast
+[2026.05.14-08.29.52:507][103]LogTexture: Display: テクスチャをビルドしています:/BaseMaterial/Textures/Noises/T_Variation_1k_RGB_nonVT.T_Variation_1k_RGB_nonVT (TFO_BC7、2048x2048 x1x1x1) (推定必須メモリ:147.583323 MB)、EncodeSpeed:Fast
+[2026.05.14-08.29.52:518][103]LogTexture: Display: テクスチャをビルドしています:/BaseMaterial/Textures/Default/T_Packed_BC7.T_Packed_BC7 (TFO_BC7、8x8 x1x1x1) (推定必須メモリ:1.005189 MB)、EncodeSpeed:Fast
+[2026.05.14-08.30.04:809][818]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.30.04:809][818]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.04:809][818]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.30.04:809][818]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.04:850][820]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.30.04:851][820]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.30.04:851][820]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.30.04:851][820]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.04:851][820]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.30.04:851][820]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.08:012][  5]LogEditorTransaction: Undo Rerouteノードを作成
+[2026.05.14-08.30.08:220][  5]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.05.14-08.30.09:000][  5]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.05.14-08.30.09:892][ 46]LogEditorTransaction: Undo ノードを移動
+[2026.05.14-08.30.10:771][ 86]LogEditorTransaction: Undo Vector ピン の値を変更
+[2026.05.14-08.30.10:955][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.05.14-08.30.11:631][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   0.24ms
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Shader Count: 12
+[2026.05.14-08.30.11:662][ 86]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.12:370][127]LogEditorTransaction: Undo PIEリンクを作成
+[2026.05.14-08.30.12:553][127]LogUObjectHash: Compacting FUObjectHashTables data took   0.24ms
+[2026.05.14-08.30.13:240][127]LogUObjectHash: Compacting FUObjectHashTables data took   0.31ms
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Base pass shader: 181 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Shader Count: 12
+[2026.05.14-08.30.14:317][179]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.16:094][277]LogSlate: Window 'カラー ピッカー' being destroyed
+[2026.05.14-08.30.18:432][415]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.30.18:432][415]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.18:432][415]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.30.18:432][415]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Base pass shader: 181 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.30.18:477][418]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.27:143][933]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.30.27:143][933]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.27:143][933]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.30.27:143][933]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.30.27:238][935]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.30.34:700][381]LogMaterialEditor: Applying material M_Red
+[2026.05.14-08.30.34:767][381]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.05.14-08.30.34:954][381]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.05.14-08.30.40:046][684]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.05.14-08.30.40:050][684]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.05.14-08.30.40:119][684]LogFileHelpers: Saving Map: /Game/Project/Levels/TestLevel
+[2026.05.14-08.30.40:119][684]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Project/Levels/TestLevel] ([1] browsable assets)...
+[2026.05.14-08.30.40:119][684]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Levels/TestLevel]
+[2026.05.14-08.30.40:144][684]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.05.14-08.30.40:151][684]LogSavePackage: Moving output files for package: /Game/Project/Levels/TestLevel
+[2026.05.14-08.30.40:151][684]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/TestLevel2DB2226B4B55539A922A2181B5C2326D.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Levels/TestLevel.umap'
+[2026.05.14-08.30.40:157][684]LogFileHelpers: Saving Package: /Game/Project/Assets/Mesheds/STM_TestFloor
+[2026.05.14-08.30.40:157][684]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Project/Assets/Mesheds/STM_TestFloor] ([1] browsable assets)...
+[2026.05.14-08.30.40:167][684]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Project/Assets/Mesheds/STM_TestFloor.STM_TestFloor]
+[2026.05.14-08.30.40:167][684]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Assets/Mesheds/STM_TestFloor]
+[2026.05.14-08.30.40:167][684]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Project/Assets/Mesheds/STM_TestFloor" FILE="../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Mesheds/STM_TestFloor.uasset" SILENT=true
+[2026.05.14-08.30.40:171][684]LogSavePackage: Moving output files for package: /Game/Project/Assets/Mesheds/STM_TestFloor
+[2026.05.14-08.30.40:171][684]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/STM_TestFloorB34BC154457EDB3B2B2BF3AB686B444C.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Mesheds/STM_TestFloor.uasset'
+[2026.05.14-08.30.40:171][684]LogFileHelpers: Saving Package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.30.40:172][684]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Project/Assets/Materials/M_Red] ([1] browsable assets)...
+[2026.05.14-08.30.40:179][684]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Project/Assets/Materials/M_Red.M_Red]
+[2026.05.14-08.30.40:179][684]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Assets/Materials/M_Red]
+[2026.05.14-08.30.40:179][684]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Project/Assets/Materials/M_Red" FILE="../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset" SILENT=true
+[2026.05.14-08.30.40:181][684]LogSavePackage: Moving output files for package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.30.40:181][684]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/M_Red436564A947131C78AB629FBD28EC8886.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset'
+[2026.05.14-08.30.40:190][684]LogFileHelpers: InternalPromptForCheckoutAndSave took 138.935 ms
+[2026.05.14-08.30.40:249][684]LogContentValidation: Enabled validators:
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.05.14-08.30.40:249][684]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.05.14-08.30.40:249][684]LogContentValidation: Display: Starting to validate 3 assets (0 associated objects such as actors)
+[2026.05.14-08.30.40:249][684]LogContentValidation: バリデーターによって追加された 0 追加アセット
+[2026.05.14-08.30.40:249][684]AssetCheck: /Game/Project/Levels/TestLevel アセットを検証しています
+[2026.05.14-08.30.40:249][684]AssetCheck: /Game/Project/Assets/Mesheds/STM_TestFloor アセットを検証しています
+[2026.05.14-08.30.40:249][684]AssetCheck: /Game/Project/Assets/Materials/M_Red アセットを検証しています
+[2026.05.14-08.30.40:249][684]LogContentValidation: バリデーターによって検証された 1 アセット数
+[2026.05.14-08.30.40:249][684]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 3
+[2026.05.14-08.30.40:272][684]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/SourceControl/UncontrolledChangelists.json
+[2026.05.14-08.30.51:932][384]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.30.51:941][384]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.30.51:968][384]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.30.51:968][384]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.30.51:994][384]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.30.51:995][384]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.30.52:021][384]LogUObjectHash: Compacting FUObjectHashTables data took   0.40ms
+[2026.05.14-08.31.23:399][249]LogDebuggerCommands: Repeating last play command: 選択ビューポート
+[2026.05.14-08.31.23:403][249]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.05.14-08.31.23:403][249]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.05.14-08.31.23:403][249]LogPlayLevel: Creating play world package: /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.31.23:404][249]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001694s)
+[2026.05.14-08.31.23:404][249]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Project/Levels/TestLevel.TestLevel to /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel (0.001726s)
+[2026.05.14-08.31.23:421][249]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.05.14-08.31.23:424][249]LogChaosDD: Creating Chaos Debug Draw Scene for world TestLevel
+[2026.05.14-08.31.23:426][249]LogPlayLevel: PIE: World Init took: (0.001556s)
+[2026.05.14-08.31.23:426][249]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.05.14-08.31.23:426][249]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.05.14-08.31.23:426][249]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.05.14-08.31.23:426][249]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.05.14-08.31.23:426][249]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.05.14-08.31.23:426][249]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.05.14-08.31.23:428][249]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.05.14-08.31.23:431][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.31.23:431][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.31.23:431][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.31.23:431][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.31.23:431][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='スピーカー (Senary Audio)'
+[2026.05.14-08.31.23:433][249]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='マイク配列 (Senary Audio)'
+[2026.05.14-08.31.23:443][249]LogAudioMixer: Display: Using Audio Hardware Device スピーカー (Senary Audio)
+[2026.05.14-08.31.23:443][249]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.05.14-08.31.23:443][249]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.05.14-08.31.23:443][249]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.05.14-08.31.23:445][249]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.05.14-08.31.23:445][249]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.05.14-08.31.23:446][249]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.05.14-08.31.23:446][249]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.05.14-08.31.23:446][249]LogInit: FAudioDevice initialized with ID 4.
+[2026.05.14-08.31.23:446][249]LogAudio: Display: Audio Device (ID: 4) registered with world 'TestLevel'.
+[2026.05.14-08.31.23:446][249]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.05.14-08.31.23:451][249]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.05.14-08.31.23:451][249]LogWorld: Bringing World /Game/Project/Levels/UEDPIE_0_TestLevel.TestLevel up for play (max tick rate 60) at 2026.05.14-17.31.23
+[2026.05.14-08.31.23:452][249]LogWorld: Bringing up level for play took: 0.000602
+[2026.05.14-08.31.23:453][249]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2026.05.14-08.31.23:456][249]PIE: サーバーにログインしました
+[2026.05.14-08.31.23:457][249]PIE: PIE合計開始時間 0.055 秒。
+[2026.05.14-08.31.23:507][250]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.05.14-08.31.24:928][330]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.31.24:928][330]LogWorld: BeginTearingDown for /Game/Project/Levels/UEDPIE_0_TestLevel
+[2026.05.14-08.31.24:928][330]LogWorld: UWorld::CleanupWorld for TestLevel, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.31.24:928][330]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.31.24:930][330]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.05.14-08.31.24:932][330]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.31.24:948][330]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.05.14-08.31.24:948][330]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.05.14-08.31.24:949][330]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=4
+[2026.05.14-08.31.24:951][330]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=2
+[2026.05.14-08.31.24:957][330]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.05.14-08.31.25:010][331]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.05.14-08.31.30:952][685]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Project/Assets/Materials/M_Red.M_Red
+[2026.05.14-08.31.31:377][685]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.31.31:377][685]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.31.31:377][685]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.31.31:377][685]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Base pass shader: 180 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.31.31:453][687]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.31.36:447][983]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Total job queries 530, among them cache hits 138 (26.04%), DDC hits 312 (58.87%), Duplicates 55 (10.38%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Tracking 337 distinct input hashes that result in 252 distinct outputs (74.78%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: RAM used: 3.32 MiB of 1.60 GiB budget. Usage: 0.20%
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Shaders Compiled: 25
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Jobs assigned 25, completed 25 (100%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Average time worker was idle: 447.96 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.11 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Job execution time: average 0.36 s, max 0.63 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Job life time (pending + execution): average 0.42 s, max 0.66
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Shader code size: total 217.091 KiB, numShaders 25, average 8.684 KiB, min 4.281 KiB, max 13.512 KiB
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 4.37 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.05%
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Jobs were issued in 25 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Average processing rate: 5.72 jobs/sec
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Total thread time: 5.58 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Total thread preprocess time: 8.776 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Percentage time preprocessing: 157.29%
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Effective parallelization: 1.28 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.106428
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    4 times, average 0.43 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    3 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    3 times, average 0.30 sec, max 0.32 sec, min 0.28 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    5 times, average 0.14 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                         TBasePassPSFNoLightMapPolicySkylight (compiled    3 times, average 0.12 sec, max 0.13 sec, min 0.12 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 30.84% of total time (compiled    4 times, average 0.43 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 19.71% of total time (compiled    3 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                             FDebugViewModePS - 16.01% of total time (compiled    3 times, average 0.30 sec, max 0.32 sec, min 0.28 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.28% of total time (compiled    5 times, average 0.14 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display:                                                 FLumenCardPS - 8.44% of total time (compiled    4 times, average 0.12 sec, max 0.15 sec, min 0.09 sec)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: === Material stats ===
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Materials Translated:    182
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Material Total Translate Time: 0.14 s
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Material Translation Only: 0.04 s (31%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.05.14-08.31.36:448][983]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.31.37:705][ 58]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.31.37:705][ 58]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.31.37:705][ 58]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.31.37:705][ 58]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.31.37:758][ 61]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.31.37:758][ 61]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.31.37:758][ 61]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.31.37:758][ 61]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.31.37:758][ 61]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Base pass shader: 181 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.31.38:108][ 82]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.32.04:451][655]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.32.04:451][655]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.32.04:451][655]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.32.04:451][655]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.32.04:497][658]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.32.04:497][658]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.32.04:497][658]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.32.04:497][658]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.32.04:497][658]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.32.04:847][679]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.08:569][498]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.33.08:569][498]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.08:569][498]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.33.08:569][498]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.08:621][501]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.33.08:621][501]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.33.08:621][501]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.08:621][501]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.33.08:621][501]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.08:936][520]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.33.08:937][520]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.33.08:937][520]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.33.08:937][520]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.08:937][520]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.33.08:937][520]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.17:917][ 57]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.33.17:917][ 57]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.17:918][ 57]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.33.17:918][ 57]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.17:964][ 60]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.33.17:964][ 60]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.33.17:964][ 60]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.17:964][ 60]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.33.17:964][ 60]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.33.18:230][ 76]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.22:706][344]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.33.22:706][344]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.22:706][344]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.33.22:706][344]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.33.22:756][347]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.33.27:417][626]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2094.478271
+[2026.05.14-08.33.27:700][643]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.05.14-08.33.27:701][644]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2094.745117, Update Interval: 338.663910
+[2026.05.14-08.34.08:267][876]LogSlate: Window 'メッセージ' being destroyed
+[2026.05.14-08.34.08:274][876]Message dialog closed, result: Yes, title: メッセージ, text: このマテリアルへの変更内容をオリジナルのマテリアルに適用しますか?
+/Game/Project/Assets/Materials/M_Red.M_Red
+(いいえを選択すると変更内容が失われます!)
+[2026.05.14-08.34.08:361][876]LogUObjectHash: Compacting FUObjectHashTables data took   0.58ms
+[2026.05.14-08.34.09:153][876]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.05.14-08.34.09:168][876]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.34.09:172][876]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.34.09:186][876]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.34.09:186][876]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.34.09:347][876]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.05.14-08.34.10:906][962]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.05.14-08.34.10:910][962]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.05.14-08.34.10:965][962]LogFileHelpers: Saving Map: /Game/Project/Levels/TestLevel
+[2026.05.14-08.34.10:965][962]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Project/Levels/TestLevel] ([1] browsable assets)...
+[2026.05.14-08.34.10:965][962]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Levels/TestLevel]
+[2026.05.14-08.34.10:991][962]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.05.14-08.34.10:998][962]LogSavePackage: Moving output files for package: /Game/Project/Levels/TestLevel
+[2026.05.14-08.34.10:998][962]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/TestLevel6B0684244B2198AFDC0752A8B750A20B.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Levels/TestLevel.umap'
+[2026.05.14-08.34.11:005][962]LogFileHelpers: Saving Package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.34.11:005][962]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Project/Assets/Materials/M_Red] ([1] browsable assets)...
+[2026.05.14-08.34.11:038][962]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Project/Assets/Materials/M_Red.M_Red]
+[2026.05.14-08.34.11:038][962]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Assets/Materials/M_Red]
+[2026.05.14-08.34.11:038][962]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Project/Assets/Materials/M_Red" FILE="../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset" SILENT=true
+[2026.05.14-08.34.11:041][962]LogSavePackage: Moving output files for package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.34.11:041][962]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/M_Red7EC89D8E435DF071530468B45740A491.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset'
+[2026.05.14-08.34.11:050][962]LogFileHelpers: InternalPromptForCheckoutAndSave took 139.673 ms (total: 278.609 ms)
+[2026.05.14-08.34.11:105][962]LogContentValidation: Enabled validators:
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.05.14-08.34.11:105][962]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.05.14-08.34.11:105][962]LogContentValidation: Display: Starting to validate 2 assets (0 associated objects such as actors)
+[2026.05.14-08.34.11:105][962]LogContentValidation: バリデーターによって追加された 0 追加アセット
+[2026.05.14-08.34.11:105][962]AssetCheck: /Game/Project/Levels/TestLevel アセットを検証しています
+[2026.05.14-08.34.11:105][962]AssetCheck: /Game/Project/Assets/Materials/M_Red アセットを検証しています
+[2026.05.14-08.34.11:105][962]LogContentValidation: バリデーターによって検証された 1 アセット数
+[2026.05.14-08.34.11:105][962]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Total job queries 582, among them cache hits 174 (29.90%), DDC hits 312 (53.61%), Duplicates 56 (9.62%)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Tracking 352 distinct input hashes that result in 264 distinct outputs (75.00%)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: RAM used: 3.41 MiB of 1.60 GiB budget. Usage: 0.21%
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Shaders Compiled: 40
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Jobs assigned 40, completed 40 (100%)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Average time worker was idle: 270.98 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.11 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Job execution time: average 0.37 s, max 0.63 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Job life time (pending + execution): average 0.43 s, max 0.66
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Shader code size: total 340.598 KiB, numShaders 40, average 8.515 KiB, min 4.281 KiB, max 13.512 KiB
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 7.47 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.05%
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Jobs were issued in 40 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Average processing rate: 5.35 jobs/sec
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Total thread time: 9.334 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Total thread preprocess time: 9.36 s
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Percentage time preprocessing: 100.27%
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Effective parallelization: 1.25 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.104096
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    8 times, average 0.44 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    4 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    4 times, average 0.30 sec, max 0.32 sec, min 0.28 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    9 times, average 0.15 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                         TBasePassPSFNoLightMapPolicySkylight (compiled    4 times, average 0.12 sec, max 0.13 sec, min 0.12 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 37.94% of total time (compiled    8 times, average 0.44 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.34.36:471][478]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 15.78% of total time (compiled    4 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 14.31% of total time (compiled    9 times, average 0.15 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display:                                             FDebugViewModePS - 12.78% of total time (compiled    4 times, average 0.30 sec, max 0.32 sec, min 0.28 sec)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.28% of total time (compiled    8 times, average 0.12 sec, max 0.15 sec, min 0.09 sec)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: === Material stats ===
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Materials Translated:    189
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Material Total Translate Time: 0.14 s
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Material Translation Only: 0.04 s (31%)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.05.14-08.34.36:473][478]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.34.57:257][716]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Project/Assets/Materials/M_Red.M_Red
+[2026.05.14-08.34.57:680][716]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.34.57:680][716]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.34.57:680][716]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.34.57:680][716]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.34.57:765][718]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.35.23:658][262]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.35.23:658][262]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.35.23:658][262]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.35.23:658][262]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.35.24:278][296]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.35.24:278][296]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.35.24:278][296]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.35.24:278][296]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.35.24:278][296]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.35.50:024][823]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.35.50:024][823]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.35.50:024][823]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.35.50:024][823]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.35.50:071][826]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.35.50:071][826]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.35.50:071][826]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.35.50:071][826]MaterialEditorStats: Shader Count: 2
+[2026.05.14-08.35.50:071][826]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.36.10:213][ 27]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.36.10:213][ 27]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.36.10:213][ 27]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.36.10:213][ 27]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.36.10:326][ 31]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.36.10:326][ 31]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.36.10:326][ 31]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.36.10:326][ 31]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.36.10:326][ 31]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.36.14:933][301]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.36.14:933][301]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.36.14:933][301]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.36.14:933][301]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.36.14:965][302]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.36.14:966][302]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.36.14:966][302]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.36.14:966][302]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.36.14:966][302]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.36.14:966][302]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.37.00:005][987]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.37.00:005][987]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.37.00:005][987]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.37.00:005][987]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.37.00:114][991]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.37.00:115][991]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.37.00:115][991]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.37.00:115][991]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.37.00:115][991]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.37.17:516][ 28]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.37.17:516][ 28]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.37.17:516][ 28]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.37.17:516][ 28]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.37.17:569][ 30]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Total job queries 642, among them cache hits 225 (35.05%), DDC hits 312 (48.60%), Duplicates 56 (8.72%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Tracking 361 distinct input hashes that result in 271 distinct outputs (75.07%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: RAM used: 3.46 MiB of 1.60 GiB budget. Usage: 0.21%
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Shaders Compiled: 49
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Jobs assigned 49, completed 49 (100%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Average time worker was idle: 236.21 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.11 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Job execution time: average 0.39 s, max 0.93 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Job life time (pending + execution): average 0.45 s, max 0.99
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Shader code size: total 413.312 KiB, numShaders 49, average 8.435 KiB, min 4.281 KiB, max 13.512 KiB
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 9.96 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.05%
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Jobs were issued in 49 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Average processing rate: 4.92 jobs/sec
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Total thread time: 11.947 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Total thread preprocess time: 10.003 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Percentage time preprocessing: 83.73%
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Effective parallelization: 1.20 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.099974
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    2 times, average 0.73 sec, max 0.74 sec, min 0.72 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    8 times, average 0.44 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled    4 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    4 times, average 0.30 sec, max 0.32 sec, min 0.28 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    9 times, average 0.15 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 29.64% of total time (compiled    8 times, average 0.44 sec, max 0.48 sec, min 0.36 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 12.32% of total time (compiled    4 times, average 0.37 sec, max 0.38 sec, min 0.35 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 12.22% of total time (compiled    2 times, average 0.73 sec, max 0.74 sec, min 0.72 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.18% of total time (compiled    9 times, average 0.15 sec, max 0.18 sec, min 0.11 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display:                                                 FLumenCardPS - 10.42% of total time (compiled   10 times, average 0.12 sec, max 0.15 sec, min 0.09 sec)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: === Material stats ===
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Materials Translated:    209
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Material Total Translate Time: 0.15 s
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Material Translation Only: 0.05 s (32%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.05.14-08.37.36:503][165]LogShaderCompilers: Display: ================================================
+[2026.05.14-08.38.08:858][100]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.38.08:858][100]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.38.08:858][100]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.38.08:858][100]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.38.09:505][133]MaterialEditorStats: Base pass vertex shader: 278 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 5
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.38.09:505][133]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.38.09:505][133]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.38.09:505][133]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.38.09:505][133]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.38.10:909][211]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.38.10:909][211]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.38.10:909][211]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.38.10:909][211]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.38.11:009][215]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.38.11:009][215]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.38.11:009][215]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.38.11:009][215]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.38.11:009][215]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.03:067][334]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.03:067][334]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.03:067][334]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.03:067][334]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.03:188][338]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.39.03:188][338]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.39.03:188][338]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.03:188][338]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.39.03:188][338]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.12:151][865]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.12:151][865]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.12:151][865]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.12:151][865]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.12:256][869]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.39.12:256][869]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.39.12:256][869]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.12:256][869]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.39.12:256][869]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.16:196][101]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.16:196][101]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.16:196][101]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.16:196][101]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.16:294][105]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.39.16:294][105]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.39.16:294][105]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.16:294][105]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.39.16:294][105]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.18:451][230]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.18:451][230]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.18:451][230]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.18:451][230]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.18:546][234]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.39.18:546][234]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.39.18:546][234]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.18:546][234]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.39.18:546][234]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.30:837][967]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.30:837][967]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.30:837][967]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.30:837][967]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.31:473][  1]MaterialEditorStats: Base pass vertex shader: 278 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 5
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.39.31:473][  1]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.39.31:473][  1]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.31:473][  1]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.39.31:473][  1]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.39.36:480][296]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2463.522461
+[2026.05.14-08.39.36:764][313]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.05.14-08.39.36:764][313]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2463.789307, Update Interval: 336.162598
+[2026.05.14-08.39.39:899][500]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.39.39:899][500]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.39:899][500]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.39.39:899][500]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Shader Count: 4
+[2026.05.14-08.39.39:931][501]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.04:445][957]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.40.04:445][957]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.04:445][957]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.40.04:445][957]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.40.04:507][959]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.06:854][ 96]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.40.06:854][ 96]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.06:854][ 96]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.40.06:854][ 96]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.06:886][ 97]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.40.06:886][ 97]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.40.06:886][ 97]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.06:886][ 97]MaterialEditorStats: Shader Count: 3
+[2026.05.14-08.40.06:887][ 97]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.06:916][ 98]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.40.06:916][ 98]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.40.06:916][ 98]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.40.06:917][ 98]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.06:917][ 98]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.40.06:917][ 98]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.09:654][258]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.40.09:654][258]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.09:654][258]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.40.09:654][258]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.40.09:762][262]MaterialEditorStats: Base pass vertex shader: 344 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 7
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 2
+[2026.05.14-08.40.09:762][262]MaterialEditorStats: Texture samplers: 2/16
+[2026.05.14-08.40.09:762][262]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.09:762][262]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.40.09:762][262]MaterialEditorStats: Preshaders: 3  (3 param fetches, 5 ops)
+[2026.05.14-08.40.13:441][478]MaterialEditorStats: Texture samplers: 0/16
+[2026.05.14-08.40.13:442][478]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.13:442][478]MaterialEditorStats: Shader Count: 0
+[2026.05.14-08.40.13:442][478]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Base pass shader: 179 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 1
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Base pass vertex shader: 148 instructions
+Stats: 
+Resource Limit: 64
+Resources Used: 4
+RW Resource Limit: 16
+RW Resources Used: 0
+Sampler Limit: 32
+Samplers Used: 0
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Texture samplers: 1/16
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(3)
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Shader Count: 5
+[2026.05.14-08.40.13:505][480]MaterialEditorStats: Preshaders: 2  (2 param fetches, 4 ops)
+[2026.05.14-08.40.23:739][ 92]LogMaterialEditor: Applying material M_Red
+[2026.05.14-08.40.23:825][ 92]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.05.14-08.40.24:004][ 92]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.05.14-08.40.26:372][229]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.05.14-08.40.26:377][229]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.05.14-08.40.26:431][229]LogFileHelpers: Saving Package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.40.26:431][229]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Project/Assets/Materials/M_Red] ([1] browsable assets)...
+[2026.05.14-08.40.26:439][229]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Project/Assets/Materials/M_Red.M_Red]
+[2026.05.14-08.40.26:439][229]OBJ SavePackage: Finished generating thumbnails for package [/Game/Project/Assets/Materials/M_Red]
+[2026.05.14-08.40.26:439][229]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Project/Assets/Materials/M_Red" FILE="../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset" SILENT=true
+[2026.05.14-08.40.26:441][229]LogSavePackage: Moving output files for package: /Game/Project/Assets/Materials/M_Red
+[2026.05.14-08.40.26:441][229]LogSavePackage: Moving '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Saved/M_Red83541B05423936FF51918FA53E63EFDE.tmp' to '../../../../../../Users/ktc/Desktop/unreal/ProjectStudy/Content/Project/Assets/Materials/M_Red.uasset'
+[2026.05.14-08.40.26:449][229]LogFileHelpers: InternalPromptForCheckoutAndSave took 72.212 ms (total: 350.822 ms)
+[2026.05.14-08.40.26:507][229]LogContentValidation: Enabled validators:
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.05.14-08.40.26:507][229]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.05.14-08.40.26:507][229]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.05.14-08.40.26:507][229]LogContentValidation: バリデーターによって追加された 0 追加アセット
+[2026.05.14-08.40.26:507][229]AssetCheck: /Game/Project/Assets/Materials/M_Red アセットを検証しています
+[2026.05.14-08.40.26:507][229]LogContentValidation: バリデーターによって検証された 1 アセット数
+[2026.05.14-08.40.26:507][229]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.05.14-08.40.28:894][371]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.40.28:904][371]LogSlate: Window 'M_Red' being destroyed
+[2026.05.14-08.40.28:920][371]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.05.14-08.40.28:920][371]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.05.14-08.40.28:947][371]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
